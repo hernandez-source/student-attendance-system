@@ -12,6 +12,6 @@
 
 5. tapos create kayo database named "attendancedb" sa mysql. pasok kayo don tas import nyo na don yung   file name "attendancedb.sql".
 
-6. ngayon punta kayo sa chrome type nyo to http://localhost/student-attendance-system-main/  para maaccesss nyo na yung system
+6. ngayon punta kayo sa chrome type nyo to http://localhost/student-attendance-system/  para maaccesss nyo na yung system
 
 7. para malaman nyo nyung password ng system pede nyo tingnan sa cmd mysql pasok lang kayo sa database tas type nyo "SELECT * FROM users;;" lalabas don yung list ng username and password.
